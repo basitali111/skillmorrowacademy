@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Case Study — Your Name</title>
+  <meta name="description" content="Detailed case study covering challenge, strategy, execution, and verified business outcomes." />
+
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            'electric-lime': '#C8FF00',
+            'on-electric-lime': '#161F00',
+            'electric-lime-tint': '#F9FFE6',
+            'electric-blue': '#0057FF',
+            'on-electric-blue': '#FFFFFF',
+            'electric-blue-tint': '#EFF0FF',
+            'primary': '#1A1C1A',
+            'on-primary': '#F8F7F4',
+            'surface': '#F8F7F4',
+            'surface-bright': '#FDFCF9',
+            'surface-container-low': '#F2F1EE',
+            'surface-container': '#E3E2DF',
+            'on-surface': '#1A1C1A',
+            'on-surface-variant': '#464745',
+            'outline': '#717170',
+            'outline-variant': '#C7C6C4',
+            'dark-surface': '#1A1C1A',
+            'dark-surface-container': '#242623',
+            'dark-on-surface': '#F2F1EE',
+            'dark-on-surface-variant': '#C7C6C4',
+            'dark-outline': '#3E403D',
+          },
+          fontFamily: {
+            'headline': ['"Space Grotesk"', 'sans-serif'],
+            'body': ['"Instrument Sans"', 'sans-serif'],
+            'mono': ['"Space Mono"', 'monospace'],
+          },
+          fontSize: {
+            'display-xl': ['56px', { lineHeight: '60px', letterSpacing: '-1.2px', fontWeight: '700' }],
+            'display-xl-mobile': ['34px', { lineHeight: '38px', letterSpacing: '-0.8px', fontWeight: '700' }],
+            'display-lg': ['42px', { lineHeight: '48px', letterSpacing: '-0.9px', fontWeight: '700' }],
+            'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.5px', fontWeight: '700' }],
+            'headline-lg': ['32px', { lineHeight: '38px', letterSpacing: '-0.4px', fontWeight: '600' }],
+            'title-lg': ['20px', { lineHeight: '26px', letterSpacing: '-0.15px', fontWeight: '600' }],
+            'title-md': ['17px', { lineHeight: '23px', letterSpacing: '0px', fontWeight: '600' }],
+            'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+            'body-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+            'body-sm': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+            'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.15px', fontWeight: '600' }],
+            'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.8px', fontWeight: '700' }],
+            'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.6px', fontWeight: '400' }],
+          }
+        }
+      }
+    };
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Instrument+Sans:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/styles.css" />
+  <style>
+    .material-symbols-outlined {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div id="top" class="min-h-screen flex flex-col">
+
+    <!-- Shared Sticky Bar -->
+    <header class="sticky top-0 z-50 bg-surface/90 backdrop-blur-md border-b border-outline-variant">
+      <div class="max-w-[1280px] mx-auto px-5 md:px-8 h-20 flex items-center justify-between gap-6">
+        <a href="index.html" class="font-headline text-title-lg text-on-surface tracking-tight flex items-center gap-2.5">
+          <span class="w-3 h-3 rounded-full bg-electric-lime border border-primary inline-block" aria-hidden="true"></span>
+          <span>Your Name</span>
+        </a>
+
+        <nav aria-label="Primary Navigation" class="hidden md:flex items-center gap-7">
+          <a href="index.html#about" class="font-body text-label-lg text-on-surface-variant hover:text-on-surface transition-colors">About</a>
+          <a href="index.html#services" class="font-body text-label-lg text-on-surface-variant hover:text-on-surface transition-colors">Capabilities</a>
+          <a href="index.html#skills" class="font-body text-label-lg text-on-surface-variant hover:text-on-surface transition-colors">Stack</a>
+          <a href="index.html#projects" class="font-body text-label-lg text-on-surface hover:text-electric-blue transition-colors">Work</a>
+          <a href="index.html#contact" class="font-body text-label-lg text-on-surface-variant hover:text-on-surface transition-colors">Contact</a>
+        </nav>
+
+        <a href="index.html#contact" class="inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-full bg-electric-lime text-on-electric-lime border border-primary hover:bg-primary hover:text-on-primary transition-colors font-body text-label-lg">
+          <span>Let's Talk</span>
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">north_east</span>
+        </a>
+      </div>
+    </header>
+
+    <main class="flex-1">
+
+      <!-- Case Study Header -->
+      <section class="max-w-[1280px] mx-auto px-5 md:px-8 pt-10 md:pt-14 pb-10">
+        <a href="index.html#projects" class="inline-flex items-center gap-1.5 font-mono text-label-sm uppercase text-on-surface-variant hover:text-on-surface mb-6">
+          <span class="material-symbols-outlined text-[16px]" aria-hidden="true">arrow_back</span>
+          <span>All Selected Work</span>
+        </a>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-end pb-10 border-b border-outline-variant">
+          <div class="lg:col-span-9 flex flex-col gap-3">
+            <span id="cs-category" class="font-mono text-label-md text-electric-blue uppercase">Web Build &amp; SEO</span>
+            <h1 id="cs-title" class="font-headline text-display-xl-mobile md:text-display-xl text-on-surface text-balance">B2B Advisory Digital Flagship</h1>
+            <p id="cs-summary" class="font-body text-body-lg text-on-surface-variant max-w-2xl text-pretty">
+              Rebuilt a slow legacy site into a fast, conversion-focused web platform.
+            </p>
+          </div>
+          <div class="lg:col-span-3 flex lg:justify-end">
+            <a id="cs-live-url" href="index.html#contact" class="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-full bg-electric-lime text-on-electric-lime border border-primary hover:bg-primary hover:text-on-primary transition-colors font-body text-label-lg">
+              <span>Discuss Similar Build</span>
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">north_east</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Metadata Strip -->
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-6 py-6 border-b border-outline-variant">
+          <div>
+            <span class="font-mono text-label-sm text-on-surface-variant uppercase block">Client</span>
+            <span id="cs-client" class="font-headline text-title-md text-on-surface">Apex Consulting Group</span>
+          </div>
+          <div>
+            <span class="font-mono text-label-sm text-on-surface-variant uppercase block">Role</span>
+            <span id="cs-role" class="font-headline text-title-md text-on-surface">Lead Designer &amp; Developer</span>
+          </div>
+          <div>
+            <span class="font-mono text-label-sm text-on-surface-variant uppercase block">Timeline</span>
+            <span id="cs-timeline" class="font-headline text-title-md text-on-surface">5 Weeks</span>
+          </div>
+          <div>
+            <span class="font-mono text-label-sm text-on-surface-variant uppercase block">Deliverables</span>
+            <span id="cs-deliverables" class="font-headline text-title-md text-on-surface">UI/UX, Custom Build, SEO</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Hero Visual -->
+      <section class="max-w-[1280px] mx-auto px-5 md:px-8 pb-12">
+        <div class="rounded-2xl overflow-hidden border border-outline-variant bg-surface-container-low">
+          <img id="cs-hero-img" src="assets/project-web.jpg" alt="Case study visual preview" class="w-full h-64 md:h-[480px] object-cover" />
+        </div>
+      </section>
+
+      <!-- 01 / Challenge & 02 / Strategy -->
+      <section class="max-w-[1280px] mx-auto px-5 md:px-8 py-12 border-t border-outline-variant">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10">
+          <div class="lg:col-span-4">
+            <span class="font-mono text-label-md text-electric-blue uppercase block mb-2">01 / THE CHALLENGE</span>
+            <h2 class="font-headline text-headline-lg text-on-surface">Problem Statement</h2>
+          </div>
+          <div class="lg:col-span-8">
+            <p id="cs-challenge" class="font-body text-body-lg text-on-surface text-pretty max-w-2xl"></p>
+          </div>
+        </div>
+      </section>
+
+      <section class="max-w-[1280px] mx-auto px-5 md:px-8 py-12 border-t border-outline-variant">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10">
+          <div class="lg:col-span-4">
+            <span class="font-mono text-label-md text-electric-blue uppercase block mb-2">02 / STRATEGY</span>
+            <h2 class="font-headline text-headline-lg text-on-surface">Dual Approach</h2>
+          </div>
+          <div class="lg:col-span-8 grid grid-cols-1 sm:grid-cols-2 gap-6">
+            <div class="bg-surface-container-low border border-outline-variant rounded-xl p-6">
+              <h3 class="font-headline text-title-md text-on-surface mb-2">Marketing &amp; Positioning</h3>
+              <p id="cs-strategy-mkt" class="font-body text-body-md text-on-surface-variant"></p>
+            </div>
+            <div class="bg-surface-container-low border border-outline-variant rounded-xl p-6">
+              <h3 class="font-headline text-title-md text-on-surface mb-2">Technical Architecture</h3>
+              <p id="cs-strategy-tech" class="font-body text-body-md text-on-surface-variant"></p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 03 / Execution -->
+      <section class="max-w-[1280px] mx-auto px-5 md:px-8 py-12 border-t border-outline-variant">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+          <div class="lg:col-span-4 flex flex-col gap-4">
+            <span class="font-mono text-label-md text-electric-blue uppercase">03 / EXECUTION</span>
+            <h2 class="font-headline text-headline-lg text-on-surface">Build &amp; Stack</h2>
+            <div id="cs-tools" class="flex flex-wrap gap-2 pt-1"></div>
+          </div>
+          <div class="lg:col-span-8 flex flex-col gap-6">
+            <p id="cs-execution" class="font-body text-body-lg text-on-surface-variant text-pretty"></p>
+            <div class="rounded-xl overflow-hidden border border-outline-variant bg-surface-container-low">
+              <img id="cs-secondary-img" src="assets/project-analytics.jpg" alt="Execution interface preview" class="w-full h-64 md:h-80 object-cover" />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 04 / Verified Outcomes (Dark Contrast Band) -->
+      <section class="bg-dark-surface text-dark-on-surface py-16 md:py-20 border-y border-dark-outline">
+        <div class="max-w-[1280px] mx-auto px-5 md:px-8 grid grid-cols-1 lg:grid-cols-12 gap-10">
+          <div class="lg:col-span-5 flex flex-col gap-3">
+            <span class="font-mono text-label-md text-electric-lime uppercase">04 / OUTCOME</span>
+            <h2 class="font-headline text-display-lg-mobile md:text-display-lg text-dark-on-surface">Measured Impact</h2>
+            <p class="font-body text-body-md text-dark-on-surface-variant">
+              Tracked directly via GA4, Search Console, and conversion events.
+            </p>
+          </div>
+          <div class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-6">
+            <div class="bg-dark-surface-container border border-dark-outline rounded-xl p-6">
+              <span id="cs-m1-val" class="font-headline text-headline-lg text-electric-lime block mb-1 tabular-nums">99 / 100</span>
+              <span id="cs-m1-lbl" class="font-body text-body-md text-dark-on-surface-variant">Lighthouse Score</span>
+            </div>
+            <div class="bg-dark-surface-container border border-dark-outline rounded-xl p-6">
+              <span id="cs-m2-val" class="font-headline text-headline-lg text-electric-lime block mb-1 tabular-nums">+140%</span>
+              <span id="cs-m2-lbl" class="font-body text-body-md text-dark-on-surface-variant">Inbound Leads</span>
+            </div>
+            <div class="sm:col-span-2 bg-dark-surface-container border border-dark-outline rounded-xl p-6">
+              <span class="font-mono text-label-sm text-electric-lime uppercase block mb-1">Key Takeaway</span>
+              <p id="cs-learning" class="font-body text-body-md text-dark-on-surface-variant"></p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Next / Prev Navigation -->
+      <section class="max-w-[1280px] mx-auto px-5 md:px-8 py-12">
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+          <a id="cs-prev-link" href="case-study.html" class="bg-surface-container-low border border-outline-variant rounded-xl p-6 flex items-center justify-between hover:border-primary transition-colors">
+            <div>
+              <span class="font-mono text-label-sm text-on-surface-variant uppercase block">Previous</span>
+              <span id="cs-prev-title" class="font-headline text-title-lg text-on-surface">Previous Project</span>
+            </div>
+            <span class="material-symbols-outlined text-[22px] text-on-surface" aria-hidden="true">arrow_back</span>
+          </a>
+          <a id="cs-next-link" href="case-study.html" class="bg-surface-container-low border border-outline-variant rounded-xl p-6 flex items-center justify-between hover:border-primary transition-colors">
+            <div>
+              <span class="font-mono text-label-sm text-on-surface-variant uppercase block">Next</span>
+              <span id="cs-next-title" class="font-headline text-title-lg text-on-surface">Next Project</span>
+            </div>
+            <span class="material-symbols-outlined text-[22px] text-on-surface" aria-hidden="true">arrow_forward</span>
+          </a>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-dark-surface text-dark-on-surface border-t border-dark-outline py-10">
+      <div class="max-w-[1280px] mx-auto px-5 md:px-8 flex flex-wrap items-center justify-between gap-4 font-mono text-label-sm text-dark-on-surface-variant">
+        <span>© 2026 Your Name</span>
+        <a href="index.html#projects" class="hover:text-electric-lime transition-colors">Back to Portfolio</a>
+      </div>
+    </footer>
+
+  </div>
+
+  <script src="assets/portfolio-data.js"></script>
+  <script>
+    (function () {
+      const data = window.PORTFOLIO_CASE_STUDIES || {};
+      const params = new URLSearchParams(window.location.search);
+      const id = params.get('id');
+      const study = (id && data[id]) ? data[id] : data['corporate-flagship'];
+      if (!study) return;
+
+      document.title = `${study.title} — Case Study`;
+      document.getElementById('cs-category').textContent = study.category;
+      document.getElementById('cs-title').textContent = study.title;
+      document.getElementById('cs-summary').textContent = study.summary;
+      document.getElementById('cs-client').textContent = study.client;
+      document.getElementById('cs-role').textContent = study.role;
+      document.getElementById('cs-timeline').textContent = study.timeline;
+      document.getElementById('cs-deliverables').textContent = study.deliverables;
+
+      const heroImg = document.getElementById('cs-hero-img');
+      heroImg.src = study.heroImage;
+      heroImg.alt = `${study.title} primary showcase`;
+
+      const secImg = document.getElementById('cs-secondary-img');
+      secImg.src = study.secondaryImage;
+      secImg.alt = `${study.title} secondary view`;
+
+      document.getElementById('cs-challenge').textContent = study.challenge;
+      document.getElementById('cs-strategy-mkt').textContent = study.strategyMarketing;
+      document.getElementById('cs-strategy-tech').textContent = study.strategyTech;
+      document.getElementById('cs-execution').textContent = study.execution;
+      document.getElementById('cs-learning').textContent = study.learning;
+
+      if (study.metrics && study.metrics.length >= 2) {
+        document.getElementById('cs-m1-val').textContent = study.metrics[0].value;
+        document.getElementById('cs-m1-lbl').textContent = study.metrics[0].label;
+        document.getElementById('cs-m2-val').textContent = study.metrics[1].value;
+        document.getElementById('cs-m2-lbl').textContent = study.metrics[1].label;
+      }
+
+      const toolsWrap = document.getElementById('cs-tools');
+      toolsWrap.innerHTML = '';
+      (study.tools || []).forEach((tool) => {
+        const span = document.createElement('span');
+        span.className = 'px-3 py-1 rounded-full bg-surface-container-low border border-outline-variant font-mono text-label-sm text-on-surface';
+        span.textContent = tool;
+        toolsWrap.appendChild(span);
+      });
+
+      if (study.prevId && data[study.prevId]) {
+        document.getElementById('cs-prev-link').href = `case-study.html?id=${study.prevId}`;
+        document.getElementById('cs-prev-title').textContent = data[study.prevId].title;
+      }
+      if (study.nextId && data[study.nextId]) {
+        document.getElementById('cs-next-link').href = `case-study.html?id=${study.nextId}`;
+        document.getElementById('cs-next-title').textContent = data[study.nextId].title;
+      }
+    })();
+  </script>
+</body>
+</html>

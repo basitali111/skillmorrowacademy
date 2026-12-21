@@ -1,0 +1,105 @@
+/* Editorial Growth & Code — Custom Styles & Micro-Interactions */
+
+:root {
+  --surface: #F8F7F4;
+  --surface-bright: #FDFCF9;
+  --surface-low: #F2F1EE;
+  --ink: #1A1C1A;
+  --ink-muted: #464745;
+  --lime: #C8FF00;
+  --blue: #0057FF;
+  --outline: #C7C6C4;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 5.5rem;
+}
+
+/* Crisp Editorial Selection */
+::selection {
+  background-color: var(--lime);
+  color: #161F00;
+}
+
+/* Subtle architectural grid background utility */
+.bg-editorial-grid {
+  background-image:
+    linear-gradient(to right, rgba(26, 28, 26, 0.04) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(26, 28, 26, 0.04) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+
+/* Smooth reveal animation for sections */
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.reveal-ready {
+  opacity: 0;
+}
+
+.reveal-visible {
+  animation: fadeUp 420ms cubic-bezier(0.2, 0, 0, 1) forwards;
+}
+
+/* Image hover zoom inside editorial frames */
+.editorial-frame img {
+  transition: transform 380ms cubic-bezier(0.2, 0, 0, 1);
+}
+
+.editorial-card:hover .editorial-frame img {
+  transform: scale(1.03);
+}
+
+/* Service row hover indicator */
+.capability-row {
+  transition: background-color 160ms ease-out, border-color 160ms ease-out, padding-left 180ms cubic-bezier(0.2, 0, 0, 1);
+}
+
+.capability-row:hover {
+  padding-left: 1rem;
+}
+
+/* Marquee / Ticker Strip */
+@keyframes tickerScroll {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.ticker-track {
+  display: flex;
+  width: max-content;
+  animation: tickerScroll 28s linear infinite;
+}
+
+.ticker-wrap:hover .ticker-track {
+  animation-play-state: paused;
+}
+
+/* Accessible reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .ticker-track {
+    animation: none;
+  }
+  .reveal-ready {
+    opacity: 1;
+  }
+  .reveal-visible {
+    animation: none;
+  }
+}

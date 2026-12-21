@@ -1,0 +1,1026 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Your Name — Digital Marketer &amp; Web Developer</title>
+  <meta name="description" content="Hybrid Digital Marketer and Web Developer building high-speed websites and performance funnels that attract, convert, and scale." />
+
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            'electric-lime': '#C8FF00',
+            'on-electric-lime': '#161F00',
+            'electric-lime-tint': '#F9FFE6',
+            'electric-blue': '#0057FF',
+            'on-electric-blue': '#FFFFFF',
+            'electric-blue-tint': '#EFF0FF',
+            'primary': '#1A1C1A',
+            'on-primary': '#F8F7F4',
+            'surface': '#F8F7F4',
+            'surface-bright': '#FDFCF9',
+            'surface-container-low': '#F2F1EE',
+            'surface-container': '#E3E2DF',
+            'on-surface': '#1A1C1A',
+            'on-surface-variant': '#464745',
+            'outline': '#717170',
+            'outline-variant': '#C7C6C4',
+            'dark-surface': '#1A1C1A',
+            'dark-surface-container': '#242623',
+            'dark-on-surface': '#F2F1EE',
+            'dark-on-surface-variant': '#C7C6C4',
+            'dark-outline': '#3E403D',
+            'success': '#273500',
+            'on-success': '#D9FF75',
+            'error': '#BA1A1A',
+            'on-error': '#FFFFFF',
+          },
+          fontFamily: {
+            'headline': ['"Space Grotesk"', 'sans-serif'],
+            'body': ['"Instrument Sans"', 'sans-serif'],
+            'mono': ['"Space Mono"', 'monospace'],
+          },
+          fontSize: {
+            'display-xl': ['64px', { lineHeight: '68px', letterSpacing: '-1.5px', fontWeight: '700' }],
+            'display-xl-mobile': ['36px', { lineHeight: '40px', letterSpacing: '-0.8px', fontWeight: '700' }],
+            'display-lg': ['46px', { lineHeight: '52px', letterSpacing: '-1px', fontWeight: '700' }],
+            'display-lg-mobile': ['30px', { lineHeight: '34px', letterSpacing: '-0.5px', fontWeight: '700' }],
+            'headline-lg': ['34px', { lineHeight: '40px', letterSpacing: '-0.5px', fontWeight: '600' }],
+            'headline-md': ['26px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '600' }],
+            'title-lg': ['20px', { lineHeight: '26px', letterSpacing: '-0.15px', fontWeight: '600' }],
+            'title-md': ['17px', { lineHeight: '23px', letterSpacing: '0px', fontWeight: '600' }],
+            'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+            'body-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+            'body-sm': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+            'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.15px', fontWeight: '600' }],
+            'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.8px', fontWeight: '700' }],
+            'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.6px', fontWeight: '400' }],
+          }
+        }
+      }
+    };
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Instrument+Sans:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/styles.css" />
+  <style>
+    .material-symbols-outlined {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div id="top" class="min-h-screen flex flex-col">
+
+    <!-- Sticky Frosted Navigation Bar -->
+    <header class="sticky top-0 z-50 bg-surface/90 backdrop-blur-md border-b border-outline-variant">
+      <div class="max-w-[1280px] mx-auto px-5 md:px-8 h-20 flex items-center justify-between gap-6">
+        <a href="#top" class="font-headline text-title-lg text-on-surface tracking-tight flex items-center gap-2.5">
+          <span class="w-3 h-3 rounded-full bg-electric-lime border border-primary inline-block" aria-hidden="true"></span>
+          <span>Your Name</span>
+        </a>
+
+        <nav aria-label="Primary Navigation" class="hidden md:flex items-center gap-7">
+          <a href="#about" class="font-body text-label-lg text-on-surface-variant hover:text-on-surface transition-colors">About</a>
+          <a href="#services" class="font-body text-label-lg text-on-surface-variant hover:text-on-surface transition-colors">Capabilities</a>
+          <a href="#skills" class="font-body text-label-lg text-on-surface-variant hover:text-on-surface transition-colors">Stack</a>
+          <a href="#projects" class="font-body text-label-lg text-on-surface-variant hover:text-on-surface transition-colors">Work</a>
+          <a href="#experience" class="font-body text-label-lg text-on-surface-variant hover:text-on-surface transition-colors">Experience</a>
+          <a href="#contact" class="font-body text-label-lg text-on-surface-variant hover:text-on-surface transition-colors">Contact</a>
+        </nav>
+
+        <div class="flex items-center gap-3">
+          <a href="#contact" class="hidden sm:inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-full bg-electric-lime text-on-electric-lime border border-primary hover:bg-primary hover:text-on-primary transition-colors font-body text-label-lg">
+            <span>Let's Talk</span>
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">north_east</span>
+          </a>
+
+          <!-- Mobile Menu Button -->
+          <button id="mobile-menu-btn" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label="Toggle navigation menu" class="md:hidden inline-flex items-center justify-center w-10 h-10 rounded-full border border-outline-variant bg-surface-bright text-on-surface hover:border-primary transition-colors">
+            <span id="mobile-menu-icon" class="material-symbols-outlined text-[20px]" aria-hidden="true">menu</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Drawer -->
+      <div id="mobile-nav" hidden class="md:hidden border-t border-outline-variant bg-surface-bright px-5 py-5">
+        <nav aria-label="Mobile Navigation" class="flex flex-col gap-3">
+          <a href="#about" class="mobile-nav-link font-headline text-title-md text-on-surface py-1.5 border-b border-outline-variant/60">About</a>
+          <a href="#services" class="mobile-nav-link font-headline text-title-md text-on-surface py-1.5 border-b border-outline-variant/60">Capabilities</a>
+          <a href="#skills" class="mobile-nav-link font-headline text-title-md text-on-surface py-1.5 border-b border-outline-variant/60">Stack</a>
+          <a href="#projects" class="mobile-nav-link font-headline text-title-md text-on-surface py-1.5 border-b border-outline-variant/60">Work</a>
+          <a href="#experience" class="mobile-nav-link font-headline text-title-md text-on-surface py-1.5 border-b border-outline-variant/60">Experience</a>
+          <a href="#contact" class="mobile-nav-link mt-2 inline-flex items-center justify-center gap-2 px-5 py-3 rounded-full bg-electric-lime text-on-electric-lime border border-primary font-body text-label-lg">Let's Talk</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="flex-1">
+
+      <!-- HERO SECTION -->
+      <section class="bg-editorial-grid border-b border-outline-variant">
+        <div class="max-w-[1280px] mx-auto px-5 md:px-8 pt-12 md:pt-16 pb-16 md:pb-24">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+
+            <!-- Left Column: Crisp Editorial Copy -->
+            <div class="lg:col-span-7 flex flex-col gap-6">
+              <div class="flex flex-wrap items-center gap-3">
+                <span class="font-mono text-label-sm text-on-surface uppercase px-3 py-1 bg-surface-bright border border-outline-variant rounded-full">
+                  Digital Marketer &amp; Web Developer
+                </span>
+                <span class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-electric-lime-tint text-on-electric-lime border border-electric-lime font-mono text-label-sm">
+                  <span class="w-2 h-2 rounded-full bg-success animate-pulse" aria-hidden="true"></span>
+                  <span>Open for Projects &amp; Roles</span>
+                </span>
+              </div>
+
+              <h1 class="font-headline text-display-xl-mobile md:text-display-xl text-on-surface text-balance">
+                Code That Ranks. Marketing That Converts.
+              </h1>
+
+              <p class="font-body text-body-lg text-on-surface-variant max-w-xl text-pretty">
+                I build fast, search-ready websites paired with data-backed campaigns that turn visitors into qualified revenue.
+              </p>
+
+              <div class="flex flex-wrap items-center gap-4 pt-2">
+                <a href="#projects" class="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-full bg-electric-lime text-on-electric-lime border border-primary hover:bg-primary hover:text-on-primary transition-colors font-body text-label-lg">
+                  <span>Selected Work</span>
+                  <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_downward</span>
+                </a>
+                <a href="#contact" class="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-full bg-surface-bright text-on-surface border border-primary hover:bg-primary hover:text-on-primary transition-colors font-body text-label-lg">
+                  <span>Start a Conversation</span>
+                  <span class="material-symbols-outlined text-[18px]" aria-hidden="true">north_east</span>
+                </a>
+              </div>
+            </div>
+
+            <!-- Right Column: Architectural Visual + Floating UI Cards -->
+            <div class="lg:col-span-5 relative">
+              <div class="relative rounded-2xl overflow-hidden border border-primary/20 bg-surface-container-low shadow-sm">
+                <img src="assets/hero-workspace.jpg" alt="Minimalist studio workspace of a Digital Marketer and Web Developer" class="w-full h-80 md:h-[440px] object-cover" />
+              </div>
+
+              <!-- Floating Card 1: Conversion Sparkline -->
+              <div class="hidden sm:block absolute -left-5 top-6 bg-surface-bright border border-primary rounded-xl p-4 w-52 shadow-[0_12px_32px_rgba(26,28,26,0.08)]">
+                <div class="flex items-center justify-between mb-1.5">
+                  <span class="font-mono text-label-sm text-on-surface-variant uppercase">CONVERSION</span>
+                  <span class="material-symbols-outlined text-[18px] text-electric-blue" aria-hidden="true">trending_up</span>
+                </div>
+                <div class="flex items-baseline justify-between mb-2">
+                  <span class="font-headline text-title-lg text-on-surface tabular-nums">+142%</span>
+                  <span class="font-mono text-label-sm text-on-electric-lime bg-electric-lime px-1.5 py-0.5 rounded">GA4 / SEO</span>
+                </div>
+                <svg viewBox="0 0 180 40" class="w-full h-9" aria-hidden="true">
+                  <polyline fill="none" stroke="#0057FF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" points="4,34 38,28 72,30 106,16 140,18 174,6"></polyline>
+                  <circle cx="174" cy="6" r="4" fill="#C8FF00" stroke="#1A1C1A" stroke-width="1.5"></circle>
+                </svg>
+              </div>
+
+              <!-- Floating Card 2: Dark Code Config -->
+              <div class="hidden sm:block absolute -right-3 -bottom-5 bg-dark-surface text-dark-on-surface border border-dark-outline rounded-xl p-4 w-60 shadow-[0_12px_32px_rgba(26,28,26,0.18)]">
+                <div class="flex items-center justify-between pb-2 mb-2 border-b border-dark-outline">
+                  <div class="flex items-center gap-1.5">
+                    <span class="w-2.5 h-2.5 rounded-full bg-electric-lime"></span>
+                    <span class="w-2.5 h-2.5 rounded-full bg-electric-blue"></span>
+                    <span class="w-2.5 h-2.5 rounded-full bg-dark-outline"></span>
+                  </div>
+                  <span class="font-mono text-label-sm text-dark-on-surface-variant">growth.config.ts</span>
+                </div>
+                <pre class="font-mono text-[12px] leading-relaxed text-dark-on-surface"><code>const stack = {
+  vitals: "99/100",
+  seo: "indexed",
+  roas: "4.6x"
+};</code></pre>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- Kinetic Capability Ticker -->
+        <div class="border-t border-outline-variant bg-dark-surface text-dark-on-surface py-3 overflow-hidden ticker-wrap" aria-hidden="true">
+          <div class="ticker-track font-mono text-label-sm uppercase tracking-widest flex items-center gap-8">
+            <span class="text-electric-lime">●</span><span>Technical SEO</span>
+            <span class="text-electric-blue">●</span><span>Google &amp; Meta Ads</span>
+            <span class="text-electric-lime">●</span><span>Custom Web Engineering</span>
+            <span class="text-electric-blue">●</span><span>Conversion Optimization</span>
+            <span class="text-electric-lime">●</span><span>WordPress &amp; Elementor</span>
+            <span class="text-electric-blue">●</span><span>GA4 Attribution</span>
+            <span class="text-electric-lime">●</span><span>Technical SEO</span>
+            <span class="text-electric-blue">●</span><span>Google &amp; Meta Ads</span>
+            <span class="text-electric-lime">●</span><span>Custom Web Engineering</span>
+            <span class="text-electric-blue">●</span><span>Conversion Optimization</span>
+            <span class="text-electric-lime">●</span><span>WordPress &amp; Elementor</span>
+            <span class="text-electric-blue">●</span><span>GA4 Attribution</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- 01 / ABOUT (Asymmetric Dark/Light Contrast, Minimal Copy) -->
+      <section id="about" class="bg-surface-container-low border-b border-outline-variant py-16 md:py-24">
+        <div class="max-w-[1280px] mx-auto px-5 md:px-8 grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+
+          <!-- Left: Dark Architectural Pillar Card -->
+          <div class="lg:col-span-5 bg-dark-surface text-dark-on-surface rounded-2xl p-7 md:p-8 border border-dark-outline flex flex-col gap-6">
+            <div class="flex items-center justify-between border-b border-dark-outline pb-4">
+              <span class="font-mono text-label-md text-electric-lime uppercase">DUAL DISCIPLINE</span>
+              <span class="material-symbols-outlined text-dark-on-surface-variant" aria-hidden="true">layers</span>
+            </div>
+
+            <div class="flex flex-col divide-y divide-dark-outline">
+              <div class="py-3.5 flex items-baseline justify-between gap-4">
+                <span class="font-mono text-label-sm text-electric-lime">01</span>
+                <span class="font-headline text-title-md text-dark-on-surface flex-1">Traffic Acquisition</span>
+                <span class="font-mono text-label-sm text-dark-on-surface-variant">SEO · Paid</span>
+              </div>
+              <div class="py-3.5 flex items-baseline justify-between gap-4">
+                <span class="font-mono text-label-sm text-electric-lime">02</span>
+                <span class="font-headline text-title-md text-dark-on-surface flex-1">Web Engineering</span>
+                <span class="font-mono text-label-sm text-dark-on-surface-variant">Code · CMS</span>
+              </div>
+              <div class="pt-3.5 flex items-baseline justify-between gap-4">
+                <span class="font-mono text-label-sm text-electric-lime">03</span>
+                <span class="font-headline text-title-md text-dark-on-surface flex-1">Clean Attribution</span>
+                <span class="font-mono text-label-sm text-dark-on-surface-variant">GA4 · CRO</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right: Two Concise Editorial Paragraphs -->
+          <div class="lg:col-span-7 flex flex-col gap-6">
+            <span class="font-mono text-label-md text-electric-blue uppercase">01 / ABOUT</span>
+            <h2 class="font-headline text-display-lg-mobile md:text-display-lg text-on-surface text-balance">
+              One Person. Zero Handoff Friction.
+            </h2>
+
+            <div class="flex flex-col gap-4 max-w-2xl">
+              <p class="font-body text-body-lg text-on-surface text-pretty">
+                Most businesses lose momentum in the gap between marketers who drive clicks and developers who build pages. I handle both—engineering fast interfaces built from day one to rank, load instantly, and convert.
+              </p>
+              <p class="font-body text-body-md text-on-surface-variant text-pretty">
+                Whether auditing technical SEO, launching Google and Meta campaigns, or shipping custom websites, every decision ties directly to measurable business growth.
+              </p>
+            </div>
+
+            <div class="pt-2 flex flex-wrap items-center gap-4">
+              <a href="#contact" class="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-full bg-primary text-on-primary border border-primary hover:bg-electric-lime hover:text-on-electric-lime transition-colors font-body text-label-lg">
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">download</span>
+                <span>Request CV / Resume</span>
+              </a>
+              <span class="font-mono text-label-sm text-on-surface-variant">Remote &amp; Global Availability</span>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- 02 / CAPABILITIES (Hairline Ledger + Interactive Switcher, Not 16 Identical Cards!) -->
+      <section id="services" class="max-w-[1280px] mx-auto px-5 md:px-8 py-16 md:py-24">
+        <div class="flex flex-wrap items-end justify-between gap-6 mb-12 pb-6 border-b border-outline-variant">
+          <div class="flex flex-col gap-2">
+            <span class="font-mono text-label-md text-on-surface-variant uppercase">02 / CAPABILITIES</span>
+            <h2 class="font-headline text-display-lg-mobile md:text-display-lg text-on-surface">What I Deliver</h2>
+          </div>
+
+          <!-- Discipline Switcher -->
+          <div class="inline-flex items-center p-1 rounded-full bg-surface-container-low border border-outline-variant" role="tablist" aria-label="Capability Disciplines">
+            <button type="button" role="tab" aria-selected="true" data-cap-tab="all" class="cap-tab-btn px-4 py-1.5 rounded-full bg-primary text-on-primary font-mono text-label-sm uppercase transition-colors cursor-pointer">
+              Both
+            </button>
+            <button type="button" role="tab" aria-selected="false" data-cap-tab="marketing" class="cap-tab-btn px-4 py-1.5 rounded-full text-on-surface-variant hover:text-on-surface font-mono text-label-sm uppercase transition-colors cursor-pointer">
+              Marketing
+            </button>
+            <button type="button" role="tab" aria-selected="false" data-cap-tab="dev" class="cap-tab-btn px-4 py-1.5 rounded-full text-on-surface-variant hover:text-on-surface font-mono text-label-sm uppercase transition-colors cursor-pointer">
+              Engineering
+            </button>
+          </div>
+        </div>
+
+        <div id="capabilities-grid" class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+
+          <!-- Discipline 01: Digital Marketing -->
+          <div data-cap-panel="marketing" class="flex flex-col">
+            <div class="flex items-center justify-between mb-4">
+              <div class="flex items-center gap-2.5">
+                <span class="w-2.5 h-2.5 rounded-full bg-electric-blue"></span>
+                <h3 class="font-headline text-headline-md text-on-surface">Digital Marketing</h3>
+              </div>
+              <span class="font-mono text-label-sm text-electric-blue uppercase">Acquisition</span>
+            </div>
+
+            <div class="divide-y divide-outline-variant border-y border-outline-variant">
+              <div class="capability-row py-5 flex items-start justify-between gap-4 hover:bg-surface-bright">
+                <div class="flex items-start gap-4">
+                  <span class="font-mono text-label-md text-electric-blue pt-1">01</span>
+                  <div>
+                    <h4 class="font-headline text-title-md text-on-surface">Search Engine Optimization</h4>
+                    <p class="font-body text-body-sm text-on-surface-variant mt-1">Technical audits, keyword architecture, and compounding organic reach.</p>
+                  </div>
+                </div>
+                <span class="font-mono text-label-sm text-on-surface-variant shrink-0 border border-outline-variant px-2 py-0.5 rounded">SEO</span>
+              </div>
+
+              <div class="capability-row py-5 flex items-start justify-between gap-4 hover:bg-surface-bright">
+                <div class="flex items-start gap-4">
+                  <span class="font-mono text-label-md text-electric-blue pt-1">02</span>
+                  <div>
+                    <h4 class="font-headline text-title-md text-on-surface">Google &amp; Meta Ads</h4>
+                    <p class="font-body text-body-sm text-on-surface-variant mt-1">High-intent search capture, creative testing, and lower CPA.</p>
+                  </div>
+                </div>
+                <span class="font-mono text-label-sm text-on-surface-variant shrink-0 border border-outline-variant px-2 py-0.5 rounded">PAID</span>
+              </div>
+
+              <div class="capability-row py-5 flex items-start justify-between gap-4 hover:bg-surface-bright">
+                <div class="flex items-start gap-4">
+                  <span class="font-mono text-label-md text-electric-blue pt-1">03</span>
+                  <div>
+                    <h4 class="font-headline text-title-md text-on-surface">Content &amp; Lead Funnels</h4>
+                    <p class="font-body text-body-sm text-on-surface-variant mt-1">Sharp brand positioning, social systems, and inbound capture.</p>
+                  </div>
+                </div>
+                <span class="font-mono text-label-sm text-on-surface-variant shrink-0 border border-outline-variant px-2 py-0.5 rounded">FUNNELS</span>
+              </div>
+
+              <div class="capability-row py-5 flex items-start justify-between gap-4 hover:bg-surface-bright">
+                <div class="flex items-start gap-4">
+                  <span class="font-mono text-label-md text-electric-blue pt-1">04</span>
+                  <div>
+                    <h4 class="font-headline text-title-md text-on-surface">Analytics &amp; Attribution</h4>
+                    <p class="font-body text-body-sm text-on-surface-variant mt-1">GA4 events, conversion APIs, and transparent ROI reporting.</p>
+                  </div>
+                </div>
+                <span class="font-mono text-label-sm text-on-surface-variant shrink-0 border border-outline-variant px-2 py-0.5 rounded">DATA</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Discipline 02: Web Development -->
+          <div data-cap-panel="dev" class="flex flex-col">
+            <div class="flex items-center justify-between mb-4">
+              <div class="flex items-center gap-2.5">
+                <span class="w-2.5 h-2.5 rounded-full bg-electric-lime border border-primary"></span>
+                <h3 class="font-headline text-headline-md text-on-surface">Web Development</h3>
+              </div>
+              <span class="font-mono text-label-sm text-on-surface-variant uppercase">Engineering</span>
+            </div>
+
+            <div class="divide-y divide-outline-variant border-y border-outline-variant">
+              <div class="capability-row py-5 flex items-start justify-between gap-4 hover:bg-surface-bright">
+                <div class="flex items-start gap-4">
+                  <span class="font-mono text-label-md text-on-surface pt-1">01</span>
+                  <div>
+                    <h4 class="font-headline text-title-md text-on-surface">Custom Web &amp; UI/UX</h4>
+                    <p class="font-body text-body-sm text-on-surface-variant mt-1">Responsive interfaces crafted for clarity, speed, and trust.</p>
+                  </div>
+                </div>
+                <span class="font-mono text-label-sm text-on-surface-variant shrink-0 border border-outline-variant px-2 py-0.5 rounded">UI/UX</span>
+              </div>
+
+              <div class="capability-row py-5 flex items-start justify-between gap-4 hover:bg-surface-bright">
+                <div class="flex items-start gap-4">
+                  <span class="font-mono text-label-md text-on-surface pt-1">02</span>
+                  <div>
+                    <h4 class="font-headline text-title-md text-on-surface">WordPress &amp; Landing Pages</h4>
+                    <p class="font-body text-body-sm text-on-surface-variant mt-1">Flexible CMS workflows and focused pages for ad traffic.</p>
+                  </div>
+                </div>
+                <span class="font-mono text-label-sm text-on-surface-variant shrink-0 border border-outline-variant px-2 py-0.5 rounded">CMS / CRO</span>
+              </div>
+
+              <div class="capability-row py-5 flex items-start justify-between gap-4 hover:bg-surface-bright">
+                <div class="flex items-start gap-4">
+                  <span class="font-mono text-label-md text-on-surface pt-1">03</span>
+                  <div>
+                    <h4 class="font-headline text-title-md text-on-surface">E-Commerce Storefronts</h4>
+                    <p class="font-body text-body-sm text-on-surface-variant mt-1">Frictionless product discovery and streamlined checkout flows.</p>
+                  </div>
+                </div>
+                <span class="font-mono text-label-sm text-on-surface-variant shrink-0 border border-outline-variant px-2 py-0.5 rounded">SHOP</span>
+              </div>
+
+              <div class="capability-row py-5 flex items-start justify-between gap-4 hover:bg-surface-bright">
+                <div class="flex items-start gap-4">
+                  <span class="font-mono text-label-md text-on-surface pt-1">04</span>
+                  <div>
+                    <h4 class="font-headline text-title-md text-on-surface">Speed &amp; Care</h4>
+                    <p class="font-body text-body-sm text-on-surface-variant mt-1">Core Web Vitals tuning, security checks, and reliable uptime.</p>
+                  </div>
+                </div>
+                <span class="font-mono text-label-sm text-on-surface-variant shrink-0 border border-outline-variant px-2 py-0.5 rounded">VITALS</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- 03 / STACK (Compact 4-Column Index Matrix) -->
+      <section id="skills" class="bg-surface-container-low border-y border-outline-variant py-14 md:py-16">
+        <div class="max-w-[1280px] mx-auto px-5 md:px-8">
+          <div class="flex flex-wrap items-baseline justify-between gap-4 mb-8">
+            <span class="font-mono text-label-md text-on-surface-variant uppercase">03 / CORE TOOLKIT</span>
+            <span class="font-mono text-label-sm text-on-surface-variant">Daily Stack Across Growth &amp; Code</span>
+          </div>
+
+          <div class="grid grid-cols-2 md:grid-cols-4 gap-8 pt-6 border-t border-outline-variant">
+            <div class="flex flex-col gap-3">
+              <h3 class="font-mono text-label-md text-electric-blue uppercase">Acquisition</h3>
+              <ul class="font-body text-body-md text-on-surface flex flex-col gap-1.5">
+                <li>Technical &amp; On-Page SEO</li>
+                <li>Google Ads (Search/Display)</li>
+                <li>Meta Ads Manager</li>
+                <li>Social Strategy</li>
+              </ul>
+            </div>
+
+            <div class="flex flex-col gap-3">
+              <h3 class="font-mono text-label-md text-electric-blue uppercase">Intelligence</h3>
+              <ul class="font-body text-body-md text-on-surface flex flex-col gap-1.5">
+                <li>Google Analytics 4</li>
+                <li>Search Console</li>
+                <li>Keyword &amp; Intent Mapping</li>
+                <li>Conversion Testing (CRO)</li>
+              </ul>
+            </div>
+
+            <div class="flex flex-col gap-3">
+              <h3 class="font-mono text-label-md text-on-surface uppercase">Frontend</h3>
+              <ul class="font-body text-body-md text-on-surface flex flex-col gap-1.5">
+                <li>Semantic HTML5 &amp; CSS3</li>
+                <li>Modern JavaScript</li>
+                <li>Tailwind &amp; Responsive UI</li>
+                <li>Core Web Vitals</li>
+              </ul>
+            </div>
+
+            <div class="flex flex-col gap-3">
+              <h3 class="font-mono text-label-md text-on-surface uppercase">Platforms</h3>
+              <ul class="font-body text-body-md text-on-surface flex flex-col gap-1.5">
+                <li>WordPress Custom Builds</li>
+                <li>Elementor Pro</li>
+                <li>UI/UX Wireframing</li>
+                <li>Pixel &amp; CAPI Setup</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 04 / SELECTED WORK (Asymmetric Showcase: 2 Flagship + 2 Horizontal + 2 KPI Campaign Cards) -->
+      <section id="projects" class="max-w-[1280px] mx-auto px-5 md:px-8 py-16 md:py-24">
+        <div class="flex flex-wrap items-end justify-between gap-6 mb-12">
+          <div class="flex flex-col gap-2">
+            <span class="font-mono text-label-md text-on-surface-variant uppercase">04 / SELECTED WORK</span>
+            <h2 class="font-headline text-display-lg-mobile md:text-display-lg text-on-surface">Proof Over Promises.</h2>
+          </div>
+
+          <div class="flex flex-wrap items-center gap-2" role="group" aria-label="Filter projects">
+            <button type="button" data-filter="all" aria-pressed="true" class="project-filter-btn px-4 py-2 rounded-full bg-primary text-on-primary border border-primary font-mono text-label-sm uppercase cursor-pointer transition-colors">All (6)</button>
+            <button type="button" data-filter="web" aria-pressed="false" class="project-filter-btn px-4 py-2 rounded-full bg-surface-container-low text-on-surface border border-outline-variant hover:border-primary font-mono text-label-sm uppercase cursor-pointer transition-colors">Web Builds</button>
+            <button type="button" data-filter="marketing" aria-pressed="false" class="project-filter-btn px-4 py-2 rounded-full bg-surface-container-low text-on-surface border border-outline-variant hover:border-primary font-mono text-label-sm uppercase cursor-pointer transition-colors">Growth</button>
+          </div>
+        </div>
+
+        <!-- Tier 1: 2 Flagship Visual Case Studies -->
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-8 mb-8">
+          <article data-category="web" class="project-card editorial-card md:col-span-6 bg-surface-bright border border-outline-variant rounded-2xl overflow-hidden flex flex-col justify-between hover:border-primary transition-colors">
+            <div>
+              <div class="editorial-frame overflow-hidden border-b border-outline-variant bg-surface-container-low">
+                <img src="assets/project-web.jpg" alt="B2B Advisory Digital Flagship website preview" class="w-full h-64 object-cover" />
+              </div>
+              <div class="p-7 flex flex-col gap-3">
+                <div class="flex items-center justify-between gap-2">
+                  <span class="font-mono text-label-sm text-electric-blue uppercase">Web Build &amp; SEO</span>
+                  <span class="font-mono text-label-sm text-on-surface-variant">Apex Consulting</span>
+                </div>
+                <h3 class="font-headline text-headline-md text-on-surface">B2B Advisory Digital Flagship</h3>
+                <p class="font-body text-body-md text-on-surface-variant">
+                  Rebuilt a slow legacy site into a 99/100 performance platform with structured lead capture.
+                </p>
+              </div>
+            </div>
+            <footer class="px-7 pb-7 pt-4 border-t border-outline-variant flex items-center justify-between gap-4">
+              <span class="font-mono text-label-sm text-on-surface bg-electric-lime-tint border border-electric-lime px-2.5 py-1 rounded">+140% Inbound Leads</span>
+              <a href="case-study.html?id=corporate-flagship" class="inline-flex items-center gap-1.5 font-body text-label-lg text-on-surface hover:text-electric-blue transition-colors">
+                <span>Case Study</span>
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+              </a>
+            </footer>
+          </article>
+
+          <article data-category="web" class="project-card editorial-card md:col-span-6 bg-surface-bright border border-outline-variant rounded-2xl overflow-hidden flex flex-col justify-between hover:border-primary transition-colors">
+            <div>
+              <div class="editorial-frame overflow-hidden border-b border-outline-variant bg-surface-container-low">
+                <img src="assets/project-commerce.jpg" alt="Kanso Goods e-commerce storefront mockup" class="w-full h-64 object-cover" />
+              </div>
+              <div class="p-7 flex flex-col gap-3">
+                <div class="flex items-center justify-between gap-2">
+                  <span class="font-mono text-label-sm text-electric-blue uppercase">E-Commerce &amp; CRO</span>
+                  <span class="font-mono text-label-sm text-on-surface-variant">Kanso Goods</span>
+                </div>
+                <h3 class="font-headline text-headline-md text-on-surface">Minimalist D2C Storefront</h3>
+                <p class="font-body text-body-md text-on-surface-variant">
+                  Mobile-first shopping experience engineered to cut checkout friction and lift order value.
+                </p>
+              </div>
+            </div>
+            <footer class="px-7 pb-7 pt-4 border-t border-outline-variant flex items-center justify-between gap-4">
+              <span class="font-mono text-label-sm text-on-surface bg-electric-lime-tint border border-electric-lime px-2.5 py-1 rounded">-34% Cart Drop-off</span>
+              <a href="case-study.html?id=conversion-store" class="inline-flex items-center gap-1.5 font-body text-label-lg text-on-surface hover:text-electric-blue transition-colors">
+                <span>Case Study</span>
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+              </a>
+            </footer>
+          </article>
+        </div>
+
+        <!-- Tier 2: 2 Compact Horizontal Cards -->
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-6 mb-6">
+          <article data-category="marketing" class="project-card editorial-card md:col-span-6 bg-surface-container-low border border-outline-variant rounded-xl p-5 grid grid-cols-1 sm:grid-cols-12 gap-5 items-center hover:border-primary transition-colors">
+            <div class="editorial-frame sm:col-span-5 overflow-hidden rounded-lg border border-outline-variant">
+              <img src="assets/project-analytics.jpg" alt="Technical SEO analytics dashboard" class="w-full h-40 object-cover" />
+            </div>
+            <div class="sm:col-span-7 flex flex-col gap-2">
+              <span class="font-mono text-label-sm text-electric-blue uppercase">Technical SEO</span>
+              <h3 class="font-headline text-title-lg text-on-surface">Search Architecture Scale</h3>
+              <p class="font-body text-body-sm text-on-surface-variant">Fixed crawl errors and built intent hubs for 3.1x organic traffic.</p>
+              <a href="case-study.html?id=seo-growth" class="inline-flex items-center gap-1 font-body text-label-lg text-on-surface hover:text-electric-blue pt-1">
+                <span>Case Study</span>
+                <span class="material-symbols-outlined text-[16px]" aria-hidden="true">arrow_forward</span>
+              </a>
+            </div>
+          </article>
+
+          <article data-category="web" class="project-card editorial-card md:col-span-6 bg-surface-container-low border border-outline-variant rounded-xl p-5 grid grid-cols-1 sm:grid-cols-12 gap-5 items-center hover:border-primary transition-colors">
+            <div class="editorial-frame sm:col-span-5 overflow-hidden rounded-lg border border-outline-variant">
+              <img src="assets/project-web.jpg" alt="Campaign landing page layout" class="w-full h-40 object-cover" />
+            </div>
+            <div class="sm:col-span-7 flex flex-col gap-2">
+              <span class="font-mono text-label-sm text-electric-blue uppercase">Landing System</span>
+              <h3 class="font-headline text-title-lg text-on-surface">Ad-to-Page Funnel</h3>
+              <p class="font-body text-body-sm text-on-surface-variant">Dedicated sub-350KB campaign page hitting 6.4% lead conversion.</p>
+              <a href="case-study.html?id=campaign-landing" class="inline-flex items-center gap-1 font-body text-label-lg text-on-surface hover:text-electric-blue pt-1">
+                <span>Case Study</span>
+                <span class="material-symbols-outlined text-[16px]" aria-hidden="true">arrow_forward</span>
+              </a>
+            </div>
+          </article>
+        </div>
+
+        <!-- Tier 3: 2 High-Contrast KPI Campaign Cards (Visual Break from Images) -->
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-6">
+          <article data-category="marketing" class="project-card md:col-span-6 bg-dark-surface text-dark-on-surface border border-dark-outline rounded-xl p-6 flex flex-col justify-between gap-5 hover:border-electric-lime transition-colors">
+            <div class="flex items-start justify-between gap-4">
+              <div>
+                <span class="font-mono text-label-sm text-electric-lime uppercase block mb-1">Social &amp; Content</span>
+                <h3 class="font-headline text-title-lg text-dark-on-surface">Omnichannel Audience Engine</h3>
+              </div>
+              <span class="font-headline text-headline-md text-electric-lime tabular-nums shrink-0">+210%</span>
+            </div>
+            <p class="font-body text-body-sm text-dark-on-surface-variant">
+              Repeatable short-form pillars and UTM attribution driving 4.2x inbound inquiries.
+            </p>
+            <div class="flex items-center justify-between pt-4 border-t border-dark-outline">
+              <span class="font-mono text-label-sm text-dark-on-surface-variant">Studio Velo</span>
+              <a href="case-study.html?id=social-growth" class="inline-flex items-center gap-1 font-body text-label-lg text-dark-on-surface hover:text-electric-lime transition-colors">
+                <span>Case Study</span>
+                <span class="material-symbols-outlined text-[16px]" aria-hidden="true">arrow_forward</span>
+              </a>
+            </div>
+          </article>
+
+          <article data-category="marketing" class="project-card md:col-span-6 bg-electric-blue-tint border border-electric-blue/30 rounded-xl p-6 flex flex-col justify-between gap-5 hover:border-electric-blue transition-colors">
+            <div class="flex items-start justify-between gap-4">
+              <div>
+                <span class="font-mono text-label-sm text-electric-blue uppercase block mb-1">Paid Media</span>
+                <h3 class="font-headline text-title-lg text-on-surface">Full-Funnel Google &amp; Meta Ads</h3>
+              </div>
+              <span class="font-headline text-headline-md text-electric-blue tabular-nums shrink-0">4.6x ROAS</span>
+            </div>
+            <p class="font-body text-body-sm text-on-surface-variant">
+              High-intent search capture paired with pixel-clean retargeting to cut wasted spend by 29%.
+            </p>
+            <div class="flex items-center justify-between pt-4 border-t border-electric-blue/20">
+              <span class="font-mono text-label-sm text-on-surface-variant">Loom &amp; Craft</span>
+              <a href="case-study.html?id=paid-acquisition" class="inline-flex items-center gap-1 font-body text-label-lg text-on-surface hover:text-electric-blue transition-colors">
+                <span>Case Study</span>
+                <span class="material-symbols-outlined text-[16px]" aria-hidden="true">arrow_forward</span>
+              </a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- 05 / WORK PROCESS (Dark Contrast Band, Minimal Steps) -->
+      <section class="bg-dark-surface text-dark-on-surface py-16 md:py-24 border-y border-dark-outline">
+        <div class="max-w-[1280px] mx-auto px-5 md:px-8">
+          <div class="flex flex-wrap items-end justify-between gap-4 mb-12">
+            <div>
+              <span class="font-mono text-label-md text-electric-lime uppercase block mb-2">05 / WORKFLOW</span>
+              <h2 class="font-headline text-display-lg-mobile md:text-display-lg text-dark-on-surface">How Ideas Ship.</h2>
+            </div>
+            <span class="font-mono text-label-sm text-dark-on-surface-variant">Focused 4-Stage Execution</span>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+            <div class="border-t-2 border-electric-lime pt-5 flex flex-col gap-2">
+              <span class="font-mono text-label-md text-electric-lime">01</span>
+              <h3 class="font-headline text-title-lg text-dark-on-surface">Audit</h3>
+              <p class="font-body text-body-sm text-dark-on-surface-variant">Pinpoint traffic leaks, speed bottlenecks, and buyer intent.</p>
+            </div>
+            <div class="border-t-2 border-dark-outline pt-5 flex flex-col gap-2">
+              <span class="font-mono text-label-md text-dark-on-surface-variant">02</span>
+              <h3 class="font-headline text-title-lg text-dark-on-surface">Architect</h3>
+              <p class="font-body text-body-sm text-dark-on-surface-variant">Map clean wireframes, channel strategy, and tracking events.</p>
+            </div>
+            <div class="border-t-2 border-dark-outline pt-5 flex flex-col gap-2">
+              <span class="font-mono text-label-md text-dark-on-surface-variant">03</span>
+              <h3 class="font-headline text-title-lg text-dark-on-surface">Build</h3>
+              <p class="font-body text-body-sm text-dark-on-surface-variant">Develop responsive code, launch campaigns, and verify pixels.</p>
+            </div>
+            <div class="border-t-2 border-electric-blue pt-5 flex flex-col gap-2">
+              <span class="font-mono text-label-md text-electric-blue">04</span>
+              <h3 class="font-headline text-title-lg text-dark-on-surface">Scale</h3>
+              <p class="font-body text-body-sm text-dark-on-surface-variant">Cut underperforming spend and double down on winners.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 06 / EXPERIENCE & CREDENTIALS (Editorial Ledger + Compact Cert Card) -->
+      <section id="experience" class="max-w-[1280px] mx-auto px-5 md:px-8 py-16 md:py-24">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12">
+
+          <!-- Experience Ledger -->
+          <div class="lg:col-span-7 flex flex-col gap-6">
+            <div>
+              <span class="font-mono text-label-md text-on-surface-variant uppercase block mb-2">06 / BACKGROUND</span>
+              <h2 class="font-headline text-headline-lg text-on-surface">Experience</h2>
+            </div>
+
+            <div class="divide-y divide-outline-variant border-y border-outline-variant">
+              <div class="py-5 grid grid-cols-1 sm:grid-cols-12 gap-2 items-baseline">
+                <span class="sm:col-span-3 font-mono text-label-sm text-on-surface-variant">2024 — Present</span>
+                <div class="sm:col-span-9">
+                  <h3 class="font-headline text-title-md text-on-surface">Digital Marketer &amp; Web Developer</h3>
+                  <span class="font-mono text-label-sm text-electric-blue block mb-1">Independent Consultant / Agency</span>
+                  <p class="font-body text-body-sm text-on-surface-variant">Delivered conversion-focused websites, SEO audits, and paid acquisition for B2B and D2C brands.</p>
+                </div>
+              </div>
+
+              <div class="py-5 grid grid-cols-1 sm:grid-cols-12 gap-2 items-baseline">
+                <span class="sm:col-span-3 font-mono text-label-sm text-on-surface-variant">2022 — 2024</span>
+                <div class="sm:col-span-9">
+                  <h3 class="font-headline text-title-md text-on-surface">Front-End &amp; Growth Specialist</h3>
+                  <span class="font-mono text-label-sm text-electric-blue block mb-1">Growth Studio</span>
+                  <p class="font-body text-body-sm text-on-surface-variant">Built custom WordPress landing pages and managed GA4 tracking across client ad campaigns.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Credentials Card -->
+          <div class="lg:col-span-5 flex flex-col gap-6">
+            <div>
+              <span class="font-mono text-label-md text-on-surface-variant uppercase block mb-2">CREDENTIALS</span>
+              <h2 class="font-headline text-headline-lg text-on-surface">Certifications</h2>
+            </div>
+
+            <div class="bg-surface-container-low border border-outline-variant rounded-2xl p-6 flex flex-col divide-y divide-outline-variant">
+              <div class="pb-4">
+                <h3 class="font-headline text-title-md text-on-surface">Google Ads &amp; Analytics (GA4)</h3>
+                <p class="font-mono text-label-sm text-on-surface-variant mt-0.5">Google Skillshop • Verified</p>
+              </div>
+              <div class="py-4">
+                <h3 class="font-headline text-title-md text-on-surface">Meta Media Buying &amp; Strategy</h3>
+                <p class="font-mono text-label-sm text-on-surface-variant mt-0.5">Meta Blueprint • Verified</p>
+              </div>
+              <div class="pt-4">
+                <h3 class="font-headline text-title-md text-on-surface">Modern Responsive Web Design</h3>
+                <p class="font-mono text-label-sm text-on-surface-variant mt-0.5">Frontend Engineering • Verified</p>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- 07 / ENDORSEMENTS (Asymmetric 1 Featured + 2 Compact Quotes) -->
+      <section class="bg-surface-container-low border-y border-outline-variant py-16 md:py-24">
+        <div class="max-w-[1280px] mx-auto px-5 md:px-8">
+          <div class="mb-10">
+            <span class="font-mono text-label-md text-on-surface-variant uppercase block mb-2">07 / ENDORSEMENTS</span>
+            <h2 class="font-headline text-display-lg-mobile md:text-display-lg text-on-surface">Client Perspectives</h2>
+          </div>
+
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+            <!-- Featured Dark Pull-Quote -->
+            <article class="lg:col-span-5 bg-dark-surface text-dark-on-surface rounded-2xl p-7 md:p-8 flex flex-col justify-between gap-8 border border-dark-outline">
+              <div>
+                <span class="font-headline text-[42px] leading-none text-electric-lime block mb-3" aria-hidden="true">“</span>
+                <p class="font-headline text-title-lg text-dark-on-surface text-pretty">
+                  Rarely do you find someone who can fix your Core Web Vitals in the morning and tighten your Google Ads CPA by afternoon.
+                </p>
+              </div>
+              <footer class="pt-4 border-t border-dark-outline">
+                <div class="font-headline text-title-md text-dark-on-surface">Sarah Jenkins</div>
+                <div class="font-mono text-label-sm text-dark-on-surface-variant">Founder, Apex Consulting</div>
+              </footer>
+            </article>
+
+            <!-- Two Stacked Concise Quotes -->
+            <div class="lg:col-span-7 flex flex-col gap-6">
+              <article class="bg-surface-bright border border-outline-variant rounded-2xl p-6 flex flex-col justify-between gap-4">
+                <p class="font-body text-body-lg text-on-surface">
+                  “Our checkout drop-off fell immediately after the redesign. Clean communication, fast shipping, zero fluff.”
+                </p>
+                <footer class="flex items-center justify-between pt-3 border-t border-outline-variant">
+                  <span class="font-headline text-title-md text-on-surface">Daniel Park</span>
+                  <span class="font-mono text-label-sm text-on-surface-variant">Director, Kanso Goods</span>
+                </footer>
+              </article>
+
+              <article class="bg-surface-bright border border-outline-variant rounded-2xl p-6 flex flex-col justify-between gap-4">
+                <p class="font-body text-body-lg text-on-surface">
+                  “Structured, data-first, and reliable. Every tracking event and landing page worked properly from day one.”
+                </p>
+                <footer class="flex items-center justify-between pt-3 border-t border-outline-variant">
+                  <span class="font-headline text-title-md text-on-surface">Amina Tariq</span>
+                  <span class="font-mono text-label-sm text-on-surface-variant">Marketing Lead, Northstar</span>
+                </footer>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 08 / CONTACT -->
+      <section id="contact" class="max-w-[1280px] mx-auto px-5 md:px-8 py-16 md:py-24">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12">
+
+          <div class="lg:col-span-5 flex flex-col gap-6">
+            <div>
+              <span class="font-mono text-label-md text-on-surface-variant uppercase block mb-2">08 / CONTACT</span>
+              <h2 class="font-headline text-display-lg-mobile md:text-display-lg text-on-surface text-balance">
+                Let's Build Something Measurable.
+              </h2>
+            </div>
+
+            <p class="font-body text-body-md text-on-surface-variant">
+              Hiring for a hybrid growth/dev role or launching a new digital build? Pick a track below.
+            </p>
+
+            <!-- Interactive Intent Selectors -->
+            <div class="flex flex-col gap-3">
+              <button type="button" data-inquiry="Role Opportunity — Digital Marketing / Web Dev" class="inquiry-track text-left bg-surface-container-low border border-outline-variant rounded-xl p-4 hover:border-primary transition-colors cursor-pointer">
+                <div class="flex items-center justify-between">
+                  <span class="font-headline text-title-md text-on-surface">Hiring for a Role</span>
+                  <span class="material-symbols-outlined text-[18px] text-on-surface-variant" aria-hidden="true">work_outline</span>
+                </div>
+                <span class="font-body text-body-sm text-on-surface-variant">Full-time, contract, or agency teams.</span>
+              </button>
+
+              <button type="button" data-inquiry="Project Inquiry — Website &amp; Growth Strategy" class="inquiry-track text-left bg-electric-lime-tint border border-electric-lime rounded-xl p-4 hover:border-primary transition-colors cursor-pointer">
+                <div class="flex items-center justify-between">
+                  <span class="font-headline text-title-md text-on-electric-lime">Starting a Project</span>
+                  <span class="material-symbols-outlined text-[18px] text-on-electric-lime" aria-hidden="true">rocket_launch</span>
+                </div>
+                <span class="font-body text-body-sm text-on-electric-lime/80">Websites, SEO, or paid growth campaigns.</span>
+              </button>
+            </div>
+
+            <!-- Direct Channels + Copy Email -->
+            <div class="pt-4 border-t border-outline-variant flex flex-col gap-2.5 font-mono text-label-sm">
+              <div class="flex items-center justify-between gap-2">
+                <span class="text-on-surface-variant">Email: <span id="email-value" class="text-electric-blue">hello@yourdomain.com</span></span>
+                <button id="copy-email-btn" type="button" class="px-2.5 py-1 rounded border border-outline-variant bg-surface-bright text-on-surface hover:border-primary transition-colors cursor-pointer">
+                  Copy
+                </button>
+              </div>
+              <div class="text-on-surface-variant">LinkedIn: <a href="#contact" class="text-on-surface hover:text-electric-blue underline">linkedin.com/in/yourprofile</a></div>
+              <div class="text-on-surface-variant">GitHub: <a href="#contact" class="text-on-surface hover:text-electric-blue underline">github.com/yourhandle</a></div>
+            </div>
+          </div>
+
+          <!-- Contact Form -->
+          <div class="lg:col-span-7 bg-surface-bright border border-outline-variant rounded-2xl p-6 md:p-8">
+            <form id="contact-form" novalidate class="flex flex-col gap-5">
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <label class="flex flex-col gap-1.5">
+                  <span class="font-mono text-label-sm text-on-surface uppercase">Name</span>
+                  <input id="contact-name" type="text" required placeholder="Your name" class="w-full px-4 py-2.5 rounded-lg bg-surface text-on-surface border border-outline-variant placeholder:text-outline focus:border-primary focus:ring-1 focus:ring-primary font-body text-body-md" />
+                </label>
+                <label class="flex flex-col gap-1.5">
+                  <span class="font-mono text-label-sm text-on-surface uppercase">Email</span>
+                  <input id="contact-email" type="email" required placeholder="you@company.com" class="w-full px-4 py-2.5 rounded-lg bg-surface text-on-surface border border-outline-variant placeholder:text-outline focus:border-primary focus:ring-1 focus:ring-primary font-body text-body-md" />
+                </label>
+              </div>
+
+              <label class="flex flex-col gap-1.5">
+                <span class="font-mono text-label-sm text-on-surface uppercase">Subject</span>
+                <input id="contact-subject" type="text" required placeholder="Project scope or role details" class="w-full px-4 py-2.5 rounded-lg bg-surface text-on-surface border border-outline-variant placeholder:text-outline focus:border-primary focus:ring-1 focus:ring-primary font-body text-body-md" />
+              </label>
+
+              <label class="flex flex-col gap-1.5">
+                <span class="font-mono text-label-sm text-on-surface uppercase">Message</span>
+                <textarea id="contact-message" rows="4" required placeholder="Share your goals or timeline..." class="w-full px-4 py-2.5 rounded-lg bg-surface text-on-surface border border-outline-variant placeholder:text-outline focus:border-primary focus:ring-1 focus:ring-primary font-body text-body-md"></textarea>
+              </label>
+
+              <div id="form-feedback" hidden role="status" class="p-3.5 rounded-lg font-body text-body-sm"></div>
+
+              <div class="flex flex-wrap items-center justify-between gap-4 pt-1">
+                <button type="submit" class="inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-full bg-electric-lime text-on-electric-lime border border-primary hover:bg-primary hover:text-on-primary transition-colors font-body text-label-lg cursor-pointer">
+                  <span>Send Message</span>
+                  <span class="material-symbols-outlined text-[18px]" aria-hidden="true">send</span>
+                </button>
+                <span class="font-mono text-label-sm text-on-surface-variant">Replies within 24h</span>
+              </div>
+            </form>
+          </div>
+
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-dark-surface text-dark-on-surface border-t border-dark-outline py-12">
+      <div class="max-w-[1280px] mx-auto px-5 md:px-8 flex flex-col gap-8">
+        <div class="flex flex-wrap items-center justify-between gap-6 pb-8 border-b border-dark-outline">
+          <div>
+            <span class="font-headline text-headline-md text-dark-on-surface block">Your Name</span>
+            <span class="font-mono text-label-sm text-dark-on-surface-variant">Digital Marketer &amp; Web Developer</span>
+          </div>
+
+          <nav aria-label="Footer Navigation" class="flex flex-wrap items-center gap-6 font-body text-label-lg">
+            <a href="#about" class="text-dark-on-surface-variant hover:text-electric-lime transition-colors">About</a>
+            <a href="#services" class="text-dark-on-surface-variant hover:text-electric-lime transition-colors">Capabilities</a>
+            <a href="#projects" class="text-dark-on-surface-variant hover:text-electric-lime transition-colors">Work</a>
+            <a href="#contact" class="text-dark-on-surface-variant hover:text-electric-lime transition-colors">Contact</a>
+          </nav>
+
+          <a href="#top" aria-label="Back to top" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-full border border-dark-outline text-dark-on-surface hover:border-electric-lime hover:text-electric-lime transition-colors font-mono text-label-sm uppercase">
+            <span>Top</span>
+            <span class="material-symbols-outlined text-[16px]" aria-hidden="true">arrow_upward</span>
+          </a>
+        </div>
+
+        <div class="flex flex-wrap items-center justify-between gap-4 font-mono text-label-sm text-dark-on-surface-variant">
+          <span>© 2026 Your Name</span>
+          <div class="flex items-center gap-6">
+            <a href="#contact" class="hover:text-electric-lime transition-colors">LinkedIn</a>
+            <a href="#contact" class="hover:text-electric-lime transition-colors">GitHub</a>
+            <a href="#contact" class="hover:text-electric-lime transition-colors">Email</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    // Mobile Navigation Drawer
+    const mobileBtn = document.getElementById('mobile-menu-btn');
+    const mobileNav = document.getElementById('mobile-nav');
+    const mobileIcon = document.getElementById('mobile-menu-icon');
+    if (mobileBtn && mobileNav && mobileIcon) {
+      mobileBtn.addEventListener('click', () => {
+        const isHidden = mobileNav.hasAttribute('hidden');
+        if (isHidden) {
+          mobileNav.removeAttribute('hidden');
+          mobileBtn.setAttribute('aria-expanded', 'true');
+          mobileIcon.textContent = 'close';
+        } else {
+          mobileNav.setAttribute('hidden', '');
+          mobileBtn.setAttribute('aria-expanded', 'false');
+          mobileIcon.textContent = 'menu';
+        }
+      });
+
+      document.querySelectorAll('.mobile-nav-link').forEach((link) => {
+        link.addEventListener('click', () => {
+          mobileNav.setAttribute('hidden', '');
+          mobileBtn.setAttribute('aria-expanded', 'false');
+          mobileIcon.textContent = 'menu';
+        });
+      });
+    }
+
+    // Capabilities Discipline Switcher
+    const capGrid = document.getElementById('capabilities-grid');
+    document.querySelectorAll('.cap-tab-btn').forEach((tab) => {
+      tab.addEventListener('click', () => {
+        const mode = tab.getAttribute('data-cap-tab');
+        document.querySelectorAll('.cap-tab-btn').forEach((t) => {
+          t.setAttribute('aria-selected', 'false');
+          t.className = 'cap-tab-btn px-4 py-1.5 rounded-full text-on-surface-variant hover:text-on-surface font-mono text-label-sm uppercase transition-colors cursor-pointer';
+        });
+        tab.setAttribute('aria-selected', 'true');
+        tab.className = 'cap-tab-btn px-4 py-1.5 rounded-full bg-primary text-on-primary font-mono text-label-sm uppercase transition-colors cursor-pointer';
+
+        const panels = document.querySelectorAll('[data-cap-panel]');
+        panels.forEach((panel) => {
+          const panelType = panel.getAttribute('data-cap-panel');
+          if (mode === 'all' || mode === panelType) {
+            panel.removeAttribute('hidden');
+          } else {
+            panel.setAttribute('hidden', '');
+          }
+        });
+
+        if (capGrid) {
+          capGrid.className = mode === 'all'
+            ? 'grid grid-cols-1 lg:grid-cols-2 gap-12'
+            : 'grid grid-cols-1 max-w-3xl gap-12';
+        }
+      });
+    });
+
+    // Project Category Filtering
+    document.querySelectorAll('.project-filter-btn').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const filter = btn.getAttribute('data-filter');
+        document.querySelectorAll('.project-filter-btn').forEach((b) => {
+          b.setAttribute('aria-pressed', 'false');
+          b.className = 'project-filter-btn px-4 py-2 rounded-full bg-surface-container-low text-on-surface border border-outline-variant hover:border-primary font-mono text-label-sm uppercase cursor-pointer transition-colors';
+        });
+        btn.setAttribute('aria-pressed', 'true');
+        btn.className = 'project-filter-btn px-4 py-2 rounded-full bg-primary text-on-primary border border-primary font-mono text-label-sm uppercase cursor-pointer transition-colors';
+
+        document.querySelectorAll('.project-card').forEach((card) => {
+          const cat = card.getAttribute('data-category');
+          if (filter === 'all' || cat === filter) {
+            card.removeAttribute('hidden');
+          } else {
+            card.setAttribute('hidden', '');
+          }
+        });
+      });
+    });
+
+    // Inquiry Track Selector + Active State
+    const tracks = document.querySelectorAll('.inquiry-track');
+    tracks.forEach((track) => {
+      track.addEventListener('click', () => {
+        tracks.forEach((t) => t.classList.remove('ring-2', 'ring-primary'));
+        track.classList.add('ring-2', 'ring-primary');
+
+        const subjectInput = document.getElementById('contact-subject');
+        if (subjectInput) {
+          subjectInput.value = track.getAttribute('data-inquiry') || '';
+          subjectInput.focus();
+        }
+      });
+    });
+
+    // Copy Email Helper
+    const copyBtn = document.getElementById('copy-email-btn');
+    const emailValue = document.getElementById('email-value');
+    if (copyBtn && emailValue) {
+      copyBtn.addEventListener('click', async () => {
+        try {
+          await navigator.clipboard.writeText(emailValue.textContent.trim());
+          copyBtn.textContent = 'Copied';
+          setTimeout(() => { copyBtn.textContent = 'Copy'; }, 1800);
+        } catch {
+          copyBtn.textContent = 'Select';
+        }
+      });
+    }
+
+    // Contact Form Validation
+    const form = document.getElementById('contact-form');
+    const feedback = document.getElementById('form-feedback');
+    if (form && feedback) {
+      form.addEventListener('submit', (e) => {
+        e.preventDefault();
+        const name = document.getElementById('contact-name').value.trim();
+        const email = document.getElementById('contact-email').value.trim();
+        const subject = document.getElementById('contact-subject').value.trim();
+        const message = document.getElementById('contact-message').value.trim();
+
+        if (!name || !email || !email.includes('@') || !subject || !message) {
+          feedback.removeAttribute('hidden');
+          feedback.className = 'p-3.5 rounded-lg bg-error text-on-error font-body text-body-sm';
+          feedback.textContent = 'Please complete all fields with a valid email address.';
+          return;
+        }
+
+        feedback.removeAttribute('hidden');
+        feedback.className = 'p-3.5 rounded-lg bg-success text-on-success font-body text-body-sm';
+        feedback.textContent = 'Message ready! Connect Formspree or your backend endpoint to deliver emails live.';
+        form.reset();
+      });
+    }
+  </script>
+</body>
+</html>
