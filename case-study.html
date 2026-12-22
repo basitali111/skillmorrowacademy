@@ -6,33 +6,35 @@
   <title>Case Study — Your Name</title>
   <meta name="description" content="Detailed case study covering challenge, strategy, execution, and verified business outcomes." />
 
+  <script src="assets/theme.js"></script>
   <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
   <script id="tailwind-config">
     tailwind.config = {
       theme: {
         extend: {
           colors: {
-            'electric-lime': '#C8FF00',
-            'on-electric-lime': '#161F00',
-            'electric-lime-tint': '#F9FFE6',
-            'electric-blue': '#0057FF',
-            'on-electric-blue': '#FFFFFF',
-            'electric-blue-tint': '#EFF0FF',
-            'primary': '#1A1C1A',
-            'on-primary': '#F8F7F4',
-            'surface': '#F8F7F4',
-            'surface-bright': '#FDFCF9',
-            'surface-container-low': '#F2F1EE',
-            'surface-container': '#E3E2DF',
-            'on-surface': '#1A1C1A',
-            'on-surface-variant': '#464745',
-            'outline': '#717170',
-            'outline-variant': '#C7C6C4',
-            'dark-surface': '#1A1C1A',
-            'dark-surface-container': '#242623',
-            'dark-on-surface': '#F2F1EE',
-            'dark-on-surface-variant': '#C7C6C4',
-            'dark-outline': '#3E403D',
+            'electric-lime': 'rgb(var(--color-electric-lime) / <alpha-value>)',
+            'on-electric-lime': 'rgb(var(--color-on-electric-lime) / <alpha-value>)',
+            'electric-lime-tint': 'rgb(var(--color-electric-lime-tint) / <alpha-value>)',
+            'on-lime-tint': 'rgb(var(--color-on-lime-tint) / <alpha-value>)',
+            'electric-blue': 'rgb(var(--color-electric-blue) / <alpha-value>)',
+            'on-electric-blue': 'rgb(var(--color-on-electric-blue) / <alpha-value>)',
+            'electric-blue-tint': 'rgb(var(--color-electric-blue-tint) / <alpha-value>)',
+            'primary': 'rgb(var(--color-primary) / <alpha-value>)',
+            'on-primary': 'rgb(var(--color-on-primary) / <alpha-value>)',
+            'surface': 'rgb(var(--color-surface) / <alpha-value>)',
+            'surface-bright': 'rgb(var(--color-surface-bright) / <alpha-value>)',
+            'surface-container-low': 'rgb(var(--color-surface-container-low) / <alpha-value>)',
+            'surface-container': 'rgb(var(--color-surface-container) / <alpha-value>)',
+            'on-surface': 'rgb(var(--color-on-surface) / <alpha-value>)',
+            'on-surface-variant': 'rgb(var(--color-on-surface-variant) / <alpha-value>)',
+            'outline': 'rgb(var(--color-outline) / <alpha-value>)',
+            'outline-variant': 'rgb(var(--color-outline-variant) / <alpha-value>)',
+            'dark-surface': 'rgb(var(--color-dark-surface) / <alpha-value>)',
+            'dark-surface-container': 'rgb(var(--color-dark-surface-container) / <alpha-value>)',
+            'dark-on-surface': 'rgb(var(--color-dark-on-surface) / <alpha-value>)',
+            'dark-on-surface-variant': 'rgb(var(--color-dark-on-surface-variant) / <alpha-value>)',
+            'dark-outline': 'rgb(var(--color-dark-outline) / <alpha-value>)',
           },
           fontFamily: {
             'headline': ['"Space Grotesk"', 'sans-serif'],
@@ -90,10 +92,17 @@
           <a href="index.html#contact" class="font-body text-label-lg text-on-surface-variant hover:text-on-surface transition-colors">Contact</a>
         </nav>
 
-        <a href="index.html#contact" class="inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-full bg-electric-lime text-on-electric-lime border border-primary hover:bg-primary hover:text-on-primary transition-colors font-body text-label-lg">
-          <span>Let's Talk</span>
-          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">north_east</span>
-        </a>
+        <div class="flex items-center gap-2.5 sm:gap-3">
+          <button type="button" data-theme-toggle aria-label="Switch to dark mode" aria-pressed="false" class="inline-flex items-center justify-center gap-1.5 px-3.5 py-2 rounded-full border border-outline-variant bg-surface-bright text-on-surface hover:border-primary transition-colors font-mono text-label-sm uppercase cursor-pointer">
+            <span data-theme-icon class="material-symbols-outlined text-[16px]" aria-hidden="true">dark_mode</span>
+            <span data-theme-label class="hidden sm:inline">Dark</span>
+          </button>
+
+          <a href="index.html#contact" class="inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-full bg-electric-lime text-on-electric-lime border border-primary hover:bg-primary hover:text-on-primary transition-colors font-body text-label-lg">
+            <span>Let's Talk</span>
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">north_east</span>
+          </a>
+        </div>
       </div>
     </header>
 

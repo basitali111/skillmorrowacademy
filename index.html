@@ -6,37 +6,40 @@
   <title>Your Name — Digital Marketer &amp; Web Developer</title>
   <meta name="description" content="Hybrid Digital Marketer and Web Developer building high-speed websites and performance funnels that attract, convert, and scale." />
 
+  <script src="assets/theme.js"></script>
   <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
   <script id="tailwind-config">
     tailwind.config = {
       theme: {
         extend: {
           colors: {
-            'electric-lime': '#C8FF00',
-            'on-electric-lime': '#161F00',
-            'electric-lime-tint': '#F9FFE6',
-            'electric-blue': '#0057FF',
-            'on-electric-blue': '#FFFFFF',
-            'electric-blue-tint': '#EFF0FF',
-            'primary': '#1A1C1A',
-            'on-primary': '#F8F7F4',
-            'surface': '#F8F7F4',
-            'surface-bright': '#FDFCF9',
-            'surface-container-low': '#F2F1EE',
-            'surface-container': '#E3E2DF',
-            'on-surface': '#1A1C1A',
-            'on-surface-variant': '#464745',
-            'outline': '#717170',
-            'outline-variant': '#C7C6C4',
-            'dark-surface': '#1A1C1A',
-            'dark-surface-container': '#242623',
-            'dark-on-surface': '#F2F1EE',
-            'dark-on-surface-variant': '#C7C6C4',
-            'dark-outline': '#3E403D',
-            'success': '#273500',
-            'on-success': '#D9FF75',
-            'error': '#BA1A1A',
-            'on-error': '#FFFFFF',
+            'electric-lime': 'rgb(var(--color-electric-lime) / <alpha-value>)',
+            'on-electric-lime': 'rgb(var(--color-on-electric-lime) / <alpha-value>)',
+            'electric-lime-tint': 'rgb(var(--color-electric-lime-tint) / <alpha-value>)',
+            'on-lime-tint': 'rgb(var(--color-on-lime-tint) / <alpha-value>)',
+            'lime-dot': 'rgb(var(--color-lime-dot) / <alpha-value>)',
+            'electric-blue': 'rgb(var(--color-electric-blue) / <alpha-value>)',
+            'on-electric-blue': 'rgb(var(--color-on-electric-blue) / <alpha-value>)',
+            'electric-blue-tint': 'rgb(var(--color-electric-blue-tint) / <alpha-value>)',
+            'primary': 'rgb(var(--color-primary) / <alpha-value>)',
+            'on-primary': 'rgb(var(--color-on-primary) / <alpha-value>)',
+            'surface': 'rgb(var(--color-surface) / <alpha-value>)',
+            'surface-bright': 'rgb(var(--color-surface-bright) / <alpha-value>)',
+            'surface-container-low': 'rgb(var(--color-surface-container-low) / <alpha-value>)',
+            'surface-container': 'rgb(var(--color-surface-container) / <alpha-value>)',
+            'on-surface': 'rgb(var(--color-on-surface) / <alpha-value>)',
+            'on-surface-variant': 'rgb(var(--color-on-surface-variant) / <alpha-value>)',
+            'outline': 'rgb(var(--color-outline) / <alpha-value>)',
+            'outline-variant': 'rgb(var(--color-outline-variant) / <alpha-value>)',
+            'dark-surface': 'rgb(var(--color-dark-surface) / <alpha-value>)',
+            'dark-surface-container': 'rgb(var(--color-dark-surface-container) / <alpha-value>)',
+            'dark-on-surface': 'rgb(var(--color-dark-on-surface) / <alpha-value>)',
+            'dark-on-surface-variant': 'rgb(var(--color-dark-on-surface-variant) / <alpha-value>)',
+            'dark-outline': 'rgb(var(--color-dark-outline) / <alpha-value>)',
+            'success': 'rgb(var(--color-success) / <alpha-value>)',
+            'on-success': 'rgb(var(--color-on-success) / <alpha-value>)',
+            'error': 'rgb(var(--color-error) / <alpha-value>)',
+            'on-error': 'rgb(var(--color-on-error) / <alpha-value>)',
           },
           fontFamily: {
             'headline': ['"Space Grotesk"', 'sans-serif'],
@@ -97,7 +100,12 @@
           <a href="#contact" class="font-body text-label-lg text-on-surface-variant hover:text-on-surface transition-colors">Contact</a>
         </nav>
 
-        <div class="flex items-center gap-3">
+        <div class="flex items-center gap-2.5 sm:gap-3">
+          <button type="button" data-theme-toggle aria-label="Switch to dark mode" aria-pressed="false" class="inline-flex items-center justify-center gap-1.5 px-3.5 py-2 rounded-full border border-outline-variant bg-surface-bright text-on-surface hover:border-primary transition-colors font-mono text-label-sm uppercase cursor-pointer">
+            <span data-theme-icon class="material-symbols-outlined text-[16px]" aria-hidden="true">dark_mode</span>
+            <span data-theme-label class="hidden sm:inline">Dark</span>
+          </button>
+
           <a href="#contact" class="hidden sm:inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-full bg-electric-lime text-on-electric-lime border border-primary hover:bg-primary hover:text-on-primary transition-colors font-body text-label-lg">
             <span>Let's Talk</span>
             <span class="material-symbols-outlined text-[18px]" aria-hidden="true">north_east</span>
@@ -136,8 +144,8 @@
                 <span class="font-mono text-label-sm text-on-surface uppercase px-3 py-1 bg-surface-bright border border-outline-variant rounded-full">
                   Digital Marketer &amp; Web Developer
                 </span>
-                <span class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-electric-lime-tint text-on-electric-lime border border-electric-lime font-mono text-label-sm">
-                  <span class="w-2 h-2 rounded-full bg-success animate-pulse" aria-hidden="true"></span>
+                <span class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-electric-lime-tint text-on-lime-tint border border-electric-lime font-mono text-label-sm">
+                  <span class="w-2 h-2 rounded-full bg-lime-dot animate-pulse" aria-hidden="true"></span>
                   <span>Open for Projects &amp; Roles</span>
                 </span>
               </div>
@@ -179,8 +187,8 @@
                   <span class="font-mono text-label-sm text-on-electric-lime bg-electric-lime px-1.5 py-0.5 rounded">GA4 / SEO</span>
                 </div>
                 <svg viewBox="0 0 180 40" class="w-full h-9" aria-hidden="true">
-                  <polyline fill="none" stroke="#0057FF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" points="4,34 38,28 72,30 106,16 140,18 174,6"></polyline>
-                  <circle cx="174" cy="6" r="4" fill="#C8FF00" stroke="#1A1C1A" stroke-width="1.5"></circle>
+                  <polyline fill="none" stroke="rgb(var(--color-electric-blue))" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" points="4,34 38,28 72,30 106,16 140,18 174,6"></polyline>
+                  <circle cx="174" cy="6" r="4" fill="#C8FF00" stroke="rgb(var(--color-primary))" stroke-width="1.5"></circle>
                 </svg>
               </div>
 
@@ -509,7 +517,7 @@
               </div>
             </div>
             <footer class="px-7 pb-7 pt-4 border-t border-outline-variant flex items-center justify-between gap-4">
-              <span class="font-mono text-label-sm text-on-surface bg-electric-lime-tint border border-electric-lime px-2.5 py-1 rounded">+140% Inbound Leads</span>
+              <span class="font-mono text-label-sm text-on-lime-tint bg-electric-lime-tint border border-electric-lime px-2.5 py-1 rounded">+140% Inbound Leads</span>
               <a href="case-study.html?id=corporate-flagship" class="inline-flex items-center gap-1.5 font-body text-label-lg text-on-surface hover:text-electric-blue transition-colors">
                 <span>Case Study</span>
                 <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
@@ -534,7 +542,7 @@
               </div>
             </div>
             <footer class="px-7 pb-7 pt-4 border-t border-outline-variant flex items-center justify-between gap-4">
-              <span class="font-mono text-label-sm text-on-surface bg-electric-lime-tint border border-electric-lime px-2.5 py-1 rounded">-34% Cart Drop-off</span>
+              <span class="font-mono text-label-sm text-on-lime-tint bg-electric-lime-tint border border-electric-lime px-2.5 py-1 rounded">-34% Cart Drop-off</span>
               <a href="case-study.html?id=conversion-store" class="inline-flex items-center gap-1.5 font-body text-label-lg text-on-surface hover:text-electric-blue transition-colors">
                 <span>Case Study</span>
                 <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
@@ -791,10 +799,10 @@
 
               <button type="button" data-inquiry="Project Inquiry — Website &amp; Growth Strategy" class="inquiry-track text-left bg-electric-lime-tint border border-electric-lime rounded-xl p-4 hover:border-primary transition-colors cursor-pointer">
                 <div class="flex items-center justify-between">
-                  <span class="font-headline text-title-md text-on-electric-lime">Starting a Project</span>
-                  <span class="material-symbols-outlined text-[18px] text-on-electric-lime" aria-hidden="true">rocket_launch</span>
+                  <span class="font-headline text-title-md text-on-lime-tint">Starting a Project</span>
+                  <span class="material-symbols-outlined text-[18px] text-on-lime-tint" aria-hidden="true">rocket_launch</span>
                 </div>
-                <span class="font-body text-body-sm text-on-electric-lime/80">Websites, SEO, or paid growth campaigns.</span>
+                <span class="font-body text-body-sm text-on-lime-tint/80">Websites, SEO, or paid growth campaigns.</span>
               </button>
             </div>
 
