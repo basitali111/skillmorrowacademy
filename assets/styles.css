@@ -1,19 +1,86 @@
 /* Editorial Growth & Code — Custom Styles & Micro-Interactions */
 
-:root {
-  --surface: #F8F7F4;
-  --surface-bright: #FDFCF9;
-  --surface-low: #F2F1EE;
-  --ink: #1A1C1A;
-  --ink-muted: #464745;
-  --lime: #C8FF00;
-  --blue: #0057FF;
-  --outline: #C7C6C4;
+:root,
+[data-theme="light"] {
+  color-scheme: light;
+  --color-electric-lime: 200 255 0;
+  --color-on-electric-lime: 22 31 0;
+  --color-electric-lime-tint: 249 255 230;
+  --color-on-lime-tint: 22 31 0;
+  --color-lime-dot: 39 53 0;
+  --color-electric-blue: 0 87 255;
+  --color-on-electric-blue: 255 255 255;
+  --color-electric-blue-tint: 239 240 255;
+  --color-primary: 17 18 17;
+  --color-on-primary: 255 255 255;
+  --color-surface: 255 255 255;
+  --color-surface-bright: 255 255 255;
+  --color-surface-container-low: 245 245 244;
+  --color-surface-container: 234 234 232;
+  --color-on-surface: 17 18 17;
+  --color-on-surface-variant: 74 75 73;
+  --color-outline: 113 113 112;
+  --color-outline-variant: 212 212 208;
+  --color-dark-surface: 20 21 20;
+  --color-dark-surface-container: 32 34 32;
+  --color-dark-on-surface: 255 255 255;
+  --color-dark-on-surface-variant: 199 198 196;
+  --color-dark-outline: 52 54 51;
+  --color-success: 39 53 0;
+  --color-on-success: 217 255 117;
+  --color-error: 186 26 26;
+  --color-on-error: 255 255 255;
+  --grid-line: rgba(17, 18, 17, 0.045);
+
+  --surface: rgb(var(--color-surface));
+  --surface-bright: rgb(var(--color-surface-bright));
+  --surface-low: rgb(var(--color-surface-container-low));
+  --ink: rgb(var(--color-on-surface));
+  --ink-muted: rgb(var(--color-on-surface-variant));
+  --lime: rgb(var(--color-electric-lime));
+  --blue: rgb(var(--color-electric-blue));
+  --outline: rgb(var(--color-outline-variant));
+}
+
+[data-theme="dark"] {
+  color-scheme: dark;
+  --color-electric-lime: 200 255 0;
+  --color-on-electric-lime: 22 31 0;
+  --color-electric-lime-tint: 27 38 0;
+  --color-on-lime-tint: 217 255 117;
+  --color-lime-dot: 200 255 0;
+  --color-electric-blue: 94 155 255;
+  --color-on-electric-blue: 11 12 11;
+  --color-electric-blue-tint: 18 28 48;
+  --color-primary: 255 255 255;
+  --color-on-primary: 11 12 11;
+  --color-surface: 11 12 11;
+  --color-surface-bright: 20 21 20;
+  --color-surface-container-low: 17 18 17;
+  --color-surface-container: 28 30 28;
+  --color-on-surface: 255 255 255;
+  --color-on-surface-variant: 181 183 179;
+  --color-outline: 139 141 137;
+  --color-outline-variant: 43 45 42;
+  --color-dark-surface: 20 22 20;
+  --color-dark-surface-container: 30 32 30;
+  --color-dark-on-surface: 255 255 255;
+  --color-dark-on-surface-variant: 194 196 192;
+  --color-dark-outline: 50 53 49;
+  --color-success: 39 53 0;
+  --color-on-success: 217 255 117;
+  --color-error: 239 68 68;
+  --color-on-error: 255 255 255;
+  --grid-line: rgba(255, 255, 255, 0.06);
 }
 
 html {
   scroll-behavior: smooth;
   scroll-padding-top: 5.5rem;
+}
+
+body {
+  transition: background-color 180ms ease-out, color 180ms ease-out;
 }
 
 /* Crisp Editorial Selection */
@@ -25,8 +92,8 @@ html {
 /* Subtle architectural grid background utility */
 .bg-editorial-grid {
   background-image:
-    linear-gradient(to right, rgba(26, 28, 26, 0.04) 1px, transparent 1px),
-    linear-gradient(to bottom, rgba(26, 28, 26, 0.04) 1px, transparent 1px);
+    linear-gradient(to right, var(--grid-line) 1px, transparent 1px),
+    linear-gradient(to bottom, var(--grid-line) 1px, transparent 1px);
   background-size: 48px 48px;
 }
 
@@ -92,6 +159,9 @@ html {
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
+  }
+  body {
+    transition: none;
   }
   .ticker-track {
     animation: none;
